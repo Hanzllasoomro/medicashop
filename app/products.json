@@ -1,0 +1,133 @@
+[
+  {
+    "slug": "medical-infrared-thermometer-non-contact-forehead-body-temperature-gun",
+    "name": "Medical Infrared Thermometer Non-Contact Forehead Body Temperature Gun",
+    "category": "Medical Tools",
+    "price": 1300,
+    "original": 1700,
+    "photos": ["produk_0001_Layer-19.jpg"],
+    "detail": "Handheld infrared thermometer with a digital display and a black, curved grip."
+  },
+  {
+    "slug": "digital-ir-thermometer-forehead-ear-non-contact-infrared-body-temperature",
+    "name": "Digital IR Thermometer Forehead Ear Non-contact Infrared Body Temperature",
+    "category": "Medical Tools",
+    "price": 1300,
+    "original": 1700,
+    "photos": ["produk_0014_Layer-6.jpg"],
+    "detail": "White digital thermometer with a backlit display and a compact handle."
+  },
+  {
+    "slug": "premium-kn95-health-carbon-filter-mask-color-50-pack",
+    "name": "Premium KN95 Health Carbon Filter Mask Color 50 Pack",
+    "category": "Medical Equipments",
+    "price": 7000,
+    "original": 7500,
+    "photos": ["produk_0002_Layer-18.jpg"],
+    "detail": "Box of 50 black folding masks in the premium range."
+  },
+  {
+    "slug": "kn95-health-carbon-filter-mask-color-50-pack",
+    "name": "KN95 Health Carbon Filter Mask Color 50 Pack",
+    "category": "Medical Equipments",
+    "price": 7000,
+    "original": 7500,
+    "photos": ["produk_0003_Layer-17.jpg"],
+    "detail": "Box of 50 black masks with ear loops."
+  },
+  {
+    "slug": "health-carbon-filter-mask-color-1-packs",
+    "name": "Health Carbon Filter Mask Color 1 Packs",
+    "category": "Medical Equipments",
+    "price": 3500,
+    "original": 3900,
+    "photos": ["produk_0004_Layer-16.jpg"],
+    "detail": "Assorted color masks in a single retail pack."
+  },
+  {
+    "slug": "advanced-instant-hand-sanitizer-with-aloe",
+    "name": "Advanced Instant Hand Sanitizer with Aloe",
+    "category": "Health Care",
+    "price": 1900,
+    "original": 2300,
+    "photos": ["produk_0005_Layer-15.jpg"],
+    "detail": "Aloe hand sanitizer in a pump dispenser."
+  },
+  {
+    "slug": "liver-cleanse-detox-colon-repair-formula-22-herbs",
+    "name": "Liver Cleanse Detox Colon & Repair Formula +22 Herbs",
+    "category": "Mineral Health Supplements",
+    "price": 900,
+    "original": 1200,
+    "photos": ["produk_0006_Layer-14.jpg"],
+    "detail": "Herbal supplement in a single bottle."
+  },
+  {
+    "slug": "urinary-tract-bladder-system-health-promotes-dietary-supplement-vegie-capsules",
+    "name": "Urinary Tract Bladder System Health Promotes Dietary Supplement Vegie Capsules",
+    "category": "Mineral Health Supplements",
+    "price": 950,
+    "original": 1200,
+    "photos": ["produk_0007_Layer-13.jpg"],
+    "detail": "Dietary supplement in capsule form."
+  },
+  {
+    "slug": "honeyskin-tea-tree-foaming-face-wash-with-tea-tree-salicylic-acid",
+    "name": "HoneySkin Tea Tree Foaming Face Wash with tea tree & Salicylic Acid",
+    "category": "Cosmetics",
+    "price": 4100,
+    "original": 4900,
+    "photos": ["produk_0008_Layer-12.jpg"],
+    "detail": "Two bottles of tea tree and salicylic acid face wash."
+  },
+  {
+    "slug": "clean-beauty-revitalizing-tea-tree-shampoo-conditioner-tea-tree-mint-32oz",
+    "name": "Clean Beauty Revitalizing Tea Tree Shampoo + Conditioner Tea Tree & Mint 32oz",
+    "category": "Cosmetics",
+    "price": 4700,
+    "original": 5100,
+    "photos": ["produk_0009_Layer-11.jpg"],
+    "detail": "Tea tree and mint hair care set with one shampoo and one conditioner."
+  },
+  {
+    "slug": "tea-tree-special-shampoo-special-conditioner-duo-33-8-oz",
+    "name": "Tea Tree Special Shampoo & Special Conditioner Duo 33.8 oz",
+    "category": "Cosmetics",
+    "price": 2300,
+    "original": 2300,
+    "photos": ["produk_0010_Layer-10.jpg"],
+    "detail": "A pair of large pump bottles for shampoo and conditioner."
+  },
+  {
+    "slug": "naturals-calming-scalp-relief-conditioner-12oz",
+    "name": "Naturals Calming Scalp Relief Conditioner, 12oz",
+    "category": "Cosmetics",
+    "price": 500,
+    "original": 750,
+    "photos": ["produk_0011_Layer-9.jpg"],
+    "detail": "Conditioner in a 12 oz bottle."
+  },
+  {
+    "slug": "blue-shampoo-peppermint-rosemary-hair-shampoo",
+    "name": "Blue Shampoo – Peppermint Rosemary Hair Shampoo",
+    "category": "Cosmetics",
+    "price": 500,
+    "original": 750,
+    "photos": ["produk_0012_Layer-8.jpg"],
+    "detail": "A peppermint and rosemary hair care set with blue packaging."
+  },
+  {
+    "slug": "natural-e-aloe-vera-gel-200gram",
+    "name": "Natural-e Aloe Vera Gel – 200gram",
+    "category": "Cosmetics",
+    "price": 1100,
+    "original": 1250,
+    "photos": [
+      "prd_1_0004_Layer-1.jpg",
+      "prd_1_0003_Layer-2.jpg",
+      "prd_1_0002_Layer-3.jpg",
+      "prd_1_0000_Layer-5.jpg"
+    ],
+    "detail": "A 200 gram jar of aloe vera gel with a wide opening and a screw-top lid."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "children-and-their-families-require-more-help-with-medicines",
+    "title": "Children and their families require more help with medicines",
+    "category": "Paediatrics",
+    "image": "young-blackman-in-medical-uniform-prescribing-medicine-for-labrador.jpg"
+  },
+  {
+    "slug": "children-in-special-needs-schools-urgently-need-more-pharmacist-support-to-take-their-medicines-safely",
+    "title": "Children in special needs schools urgently need more pharmacist support to take their medicines safely",
+    "category": "Paediatrics",
+    "image": "two-pharmacists-working-together-at-pharmacy.jpg"
+  },
+  {
+    "slug": "diagnosis-and-management-of-wheeze-in-pre-school-children",
+    "title": "Diagnosis and management of wheeze in pre-school children",
+    "category": "Pharmacy",
+    "image": "handsome-pharmacist-working-in-a-pharmacy.jpg"
+  },
+  {
+    "slug": "paracetamol-use-in-infants-and-young-children",
+    "title": "Paracetamol use in infants and young children",
+    "category": "Medication",
+    "image": "close-up-of-medication-standing-on-the-table.jpg"
+  },
+  {
+    "slug": "haematopoietic-stem-cell-transplant-in-children",
+    "title": "Haematopoietic stem cell transplant in children",
+    "category": "Transplantation",
+    "image": "diverse-group-of-kids-in-science-laboratory.jpg"
+  },
+  {
+    "slug": "vision-and-eye-health-in-children",
+    "title": "Vision and eye health in children",
+    "category": "Paediatrics",
+    "image": "medicine-background.jpg"
+  }
+]

@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.work/
+.swarm/
+*.db*
+.env*
+*.tsbuildinfo
+next-env.d.ts
+screenshots/
+templates/

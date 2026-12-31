@@ -1,0 +1,458 @@
+@media (max-width: 1120px) {
+  .wrap {
+    width: 92%;
+  }
+  .bar {
+    gap: 20px;
+  }
+  .logo img {
+    max-width: 175px;
+  }
+  nav {
+    gap: 16px;
+  }
+  .grid {
+    gap: 32px 20px;
+  }
+  .editors {
+    grid-template-columns: minmax(0, 1fr) 195px;
+  }
+  .editors .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .benefits {
+    align-content: center;
+  }
+  .promos > a {
+    padding: 18px;
+  }
+  .footgrid {
+    gap: 3%;
+  }
+  .purchase {
+    grid-template-columns: minmax(0, 1.35fr) minmax(320px, 1fr);
+    gap: 18px;
+  }
+  .cartline .row img {
+    display: none;
+  }
+  .single {
+    grid-template-columns: 1fr 1fr;
+  }
+  .single .benefits {
+    display: grid;
+    grid-column: span 2;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px 22px;
+  }
+  .single .benefits svg {
+    grid-row: 1;
+    justify-self: center;
+  }
+  .single .benefits h5 {
+    grid-row: 2;
+  }
+  .single .benefits p {
+    margin: 0;
+  }
+}
+@media (max-width: 900px) {
+  .mobile {
+    display: block;
+  }
+  nav {
+    display: none;
+  }
+  nav.open {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 16px 5%;
+    background: white;
+    flex-direction: column;
+    align-items: start;
+    gap: 0;
+    box-shadow: var(--shadow);
+    max-height: 78vh;
+    overflow: auto;
+  }
+  nav > a,
+  .dropdown {
+    width: 100%;
+    padding: 10px 0;
+  }
+  .dropdown {
+    flex-wrap: wrap;
+    padding: 0;
+    gap: 0;
+  }
+  .dropdown button {
+    justify-content: space-between;
+    flex: 1;
+    padding-left: 6px;
+  }
+  .dropdown:last-child button {
+    padding: 0;
+  }
+  .submenu {
+    width: 100%;
+    position: static;
+    box-shadow: none;
+    background: #f7faf9;
+  }
+  .top {
+    font-size: 12px;
+  }
+  .top .row {
+    gap: 8px;
+  }
+  .grid,
+  .five,
+  .team {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .footgrid,
+  .promos,
+  .shops {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+  }
+  .promos {
+    gap: 16px;
+  }
+  .promos a:first-child {
+    grid-row: auto;
+  }
+  .promos a:last-child,
+  .hours {
+    grid-column: span 2;
+  }
+  .promos a:first-child img {
+    width: 85px;
+  }
+  .promos a:nth-child(3) {
+    grid-row: 2;
+    grid-column: span 2;
+  }
+  .promos a:nth-child(3) > div {
+    max-width: 48%;
+  }
+  .contact,
+  .questions,
+  .account,
+  .purchase,
+  .article {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .questions {
+    gap: 20px;
+  }
+  .questions img {
+    width: 230px;
+    margin-top: 18px;
+  }
+  .newsletter .wrap {
+    grid-template-columns: 1.2fr 1fr;
+    padding: 24px 0;
+  }
+  .newsletter img {
+    display: none;
+  }
+  .quotes .trio {
+    grid-template-columns: 1fr;
+  }
+  .quotes .panel {
+    max-width: 480px;
+    margin: auto;
+  }
+  .quotes .panel:not(:first-child) {
+    display: none;
+  }
+  .values > div:first-child {
+    padding: 40px 7%;
+  }
+  .form .pair {
+    gap: 10px;
+  }
+  .cartline .row img {
+    display: block;
+  }
+}
+@media (max-width: 700px) {
+  :root {
+    --space: 60px;
+  }
+  body {
+    font-size: 15px;
+  }
+  .wrap {
+    width: 90%;
+  }
+  .bar {
+    gap: 16px;
+    min-height: 68px;
+  }
+  .bar .logo {
+    width: 48%;
+  }
+  .logo img {
+    max-width: 100%;
+  }
+  .basket {
+    margin-right: 5px;
+  }
+  .bar > a svg {
+    width: 21px;
+  }
+  .top a:not(:first-child) {
+    display: none;
+  }
+  .top a:first-child {
+    margin: auto;
+  }
+  .hero {
+    min-height: 495px;
+    padding: 80px 5%;
+    background-position: 55% center;
+  }
+  .hero h1 {
+    font-size: clamp(33px, 7vw, 43px);
+    max-width: 440px;
+  }
+  .hero p,
+  .service p {
+    font-size: 15px;
+  }
+  .hero small {
+    font-size: 12px;
+  }
+  .hero:before {
+    background: linear-gradient(135deg, #132532b0, #007a66a8);
+  }
+  .service:before {
+    background: #025e55a1;
+  }
+  .service {
+    min-height: 390px;
+  }
+  .banner {
+    min-height: 260px;
+  }
+  .compact {
+    min-height: 185px;
+    padding: 48px 3%;
+  }
+  .intro,
+  .editors,
+  .pair,
+  .trio,
+  .values,
+  .single,
+  .newsletter .wrap,
+  .promos,
+  .billing {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .intro > div,
+  .why > div:first-child {
+    padding-right: 0;
+  }
+  .stats {
+    width: 100%;
+    font-size: 12px;
+    padding: 9px 0;
+    margin-top: 22px;
+  }
+  .stats strong {
+    font-size: 26px;
+  }
+  .stats div {
+    padding-inline: 4px;
+  }
+  .grid,
+  .five {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 18px;
+  }
+  .item {
+    font-size: 14px;
+  }
+  .editors > .panel:first-child {
+    padding: 20px 15px;
+  }
+  .photo span {
+    height: 38px;
+    width: 38px;
+    font-size: 12px;
+  }
+  .benefits {
+    padding: 32px;
+  }
+  .benefits p {
+    max-width: 260px;
+    margin: 0 auto 26px;
+  }
+  .promos a:nth-child(n),
+  .single .benefits,
+  .billing > *,
+  .hours {
+    grid-column: auto;
+    grid-row: auto;
+  }
+  .promos > a {
+    min-height: 245px;
+    padding: 24px;
+  }
+  .promos a:first-child {
+    position: relative;
+    padding-right: 36%;
+  }
+  .promos a:first-child img {
+    position: absolute;
+    right: 4%;
+    top: 8%;
+    width: 27%;
+    margin: 0;
+  }
+  .promos a:last-child h5 {
+    font-size: 21px;
+  }
+  .promos a:last-child {
+    padding-left: 4%;
+  }
+  .why img {
+    width: 70%;
+    margin: 28px auto;
+  }
+  .feature {
+    gap: 13px;
+  }
+  .feature > svg {
+    width: 32px;
+    height: 32px;
+  }
+  .logos .wrap {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .footgrid {
+    gap: 26px 16px;
+  }
+  .footgrid > div:first-child,
+  .footgrid > div:last-child {
+    grid-column: span 2;
+  }
+  .end {
+    flex-direction: column;
+    text-align: center;
+  }
+  .signup .pair {
+    grid-template-columns: 1fr 1fr;
+  }
+  .values > div + div {
+    height: 395px;
+  }
+  .team {
+    gap: 12px;
+  }
+  .team .panel {
+    padding: 10px 5px 18px;
+    font-size: 13px;
+  }
+  .team h5 {
+    font-size: 16px;
+  }
+  .team .social {
+    gap: 4px;
+  }
+  .team a {
+    padding: 3px 5px;
+  }
+  .posthero {
+    min-height: 425px;
+    padding-inline: 1%;
+  }
+  .posthero h1 {
+    font-size: 32px;
+  }
+  .article figure,
+  .tabcontent img {
+    float: none;
+    width: 100%;
+  }
+  .single .benefits {
+    display: block;
+  }
+  .single .benefits p {
+    margin-bottom: 22px;
+  }
+  .tabs button {
+    padding: 10px 6px;
+    flex: 1;
+    font-size: 12px;
+  }
+  .error {
+    flex-direction: column;
+    text-align: center;
+    min-height: 400px;
+  }
+  .error > div {
+    padding: 0;
+    border: 0;
+  }
+  .login img {
+    margin-top: -42px;
+  }
+  .cartline {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+  .cartline .row {
+    grid-column: span 3;
+    justify-content: start;
+  }
+  .cartline.labels {
+    display: none;
+  }
+  .cart .panel {
+    padding: 20px;
+  }
+  .coupon {
+    gap: 8px;
+  }
+  .coupon button {
+    padding: 13px 9px;
+  }
+  .summary,
+  .facts {
+    overflow-wrap: anywhere;
+  }
+  .breakdown > div {
+    gap: 10px;
+  }
+  .large,
+  .wide {
+    padding: 15px 24px;
+    font-size: 16px;
+  }
+}
+@media print {
+  header,
+  footer,
+  .summary button {
+    display: none;
+  }
+  .summary {
+    margin: 0;
+    box-shadow: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
