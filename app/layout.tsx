@@ -26,7 +26,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <Store>
           <Header />
           <main id="main">{children}</main>
-          <Footer />
+          <Footer buildYear={new Date().getUTCFullYear()} />
         </Store>
       </body>
     </html>

@@ -268,7 +268,9 @@ export function MessageForm({
     </form>
   );
 }
-export function Footer() {
+export function Footer({ buildYear }: { buildYear: number }) {
+  const [year, setYear] = useState(buildYear);
+  useEffect(() => setYear(new Date().getFullYear()), []);
   return (
     <footer>
       <div className="newsletter">
@@ -325,8 +327,8 @@ export function Footer() {
         </div>
         <div className="row end">
           <span>
-            © {new Date().getFullYear()} Medicashop · Demo by{" "}
-            <a href={instagram}>Hanzlla Soomro</a> · Design by MoxCreative
+            © {year} Medicashop · Demo by <a href={instagram}>Hanzlla Soomro</a>{" "}
+            · Design by MoxCreative
           </span>
           <Social />
         </div>
