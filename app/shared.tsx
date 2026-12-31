@@ -327,8 +327,7 @@ export function Footer({ buildYear }: { buildYear: number }) {
         </div>
         <div className="row end">
           <span>
-            © {year} Medicashop · Demo by <a href={instagram}>Hanzlla Soomro</a>{" "}
-            · Design by MoxCreative
+            © {year} Medicashop · Design by <a href={instagram}>Hanzlla Soomro</a>
           </span>
           <Social />
         </div>
