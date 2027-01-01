@@ -132,7 +132,7 @@ export function Header() {
       <div className="top">
         <div className="wrap row">
           <a href={url("shop")}>
-            <CircleAlert /> Demo store · Save 35% with WELCOME35
+            <CircleAlert /> Discount up to 35% for first purchase only this month.
           </a>
           <a href={"mailto:" + email}>
             <Mail />
