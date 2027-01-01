@@ -82,25 +82,25 @@ const common = [
   ],
   [
     "Where can I find past orders?",
-    "Open My Account and select Orders to see the demo orders placed in this tab.",
+    "Open My Account and select Orders to see the order summaries saved in this tab.",
   ],
   [
     "Do you offer international delivery?",
-    "The sample checkout includes a country field to preview international billing. No orders are shipped.",
+    "Shipping is currently unavailable. You can still save a list of products and print the total.",
   ],
   [
     "How does the 30-day warranty work?",
-    "The sample policy shows a 30-day return window. This portfolio site does not sell products or process returns.",
+    "Saving an order summary does not start a warranty. For questions about coverage or returns, contact the seller listed on your receipt.",
   ],
 ];
 const payment = [
   [
     "Will I be charged?",
-    "No. The checkout is a simulation. Use the sample details provided and leave your real payment information out.",
+    "No. Checkout saves an order summary in this tab. It does not collect card details or take payment.",
   ],
   [
-    "Which payment methods can I try?",
-    "Choose cash on delivery or check payments to preview the corresponding order summary.",
+    "Which payment methods can I select?",
+    "Choose cash on delivery or check payments. Your selection appears on the order summary.",
   ],
   [
     "How do I apply a coupon?",
@@ -108,10 +108,10 @@ const payment = [
   ],
   [
     "What currency are the prices in?",
-    "The sample catalog uses US dollars. Sale prices appear next to the crossed-out list price.",
+    "All prices are in US dollars. Sale prices appear next to the crossed-out list price.",
   ],
   [
-    "Can I get a receipt?",
+    "Can I print my order summary?",
     "After checkout you can print the purchase summary or save it as a PDF using your browser.",
   ],
 ];
@@ -124,7 +124,7 @@ function Questions({ billing = false }: { billing?: boolean }) {
         <h2>Most Popular Questions.</h2>
         <p>
           {billing
-            ? "Learn about sample payments, savings and receipts."
+            ? "Find out how to apply a coupon and print your order summary."
             : "Find your way around the shop, basket and account pages."}
         </p>
         <img
@@ -168,7 +168,7 @@ export function FAQ() {
             [
               "Customer support",
               "staff.png",
-              "Ask the project owner a question on WhatsApp.",
+              "Send us your question on WhatsApp.",
               "Chat now",
               whatsapp,
             ],
@@ -257,8 +257,8 @@ export function Team() {
           <small>Our value</small>
           <h2>It takes two flints to make a fire.</h2>
           <p>
-            Our sample team brings different perspectives to a shared goal,
-            making everyday shopping simpler.
+            Our team works together to make it easier to find and compare
+            everyday essentials.
           </p>
           <div className="feature">
             <Medal />
@@ -296,7 +296,8 @@ export function Team() {
         <small>Join team</small>
         <h2>Interested in joining our team?</h2>
         <p>
-          Get in touch with the project owner to talk about working together.
+          Get in touch to tell us about yourself and the role you’re interested
+          in.
         </p>
         <a className="btn large" href={url("contact-us")}>
           Contact us
@@ -387,8 +388,8 @@ export function Article({ post }: { post: Post }) {
             who you can contact if another question comes up.
           </p>
           <p>
-            This sample article is a conversation guide. For individual advice,
-            speak with a qualified clinician.
+            Use these questions to guide your next appointment. For individual
+            advice, speak with a qualified clinician.
           </p>
           <Share />
           <div className="author">
@@ -399,7 +400,7 @@ export function Article({ post }: { post: Post }) {
             </div>
           </div>
           <h2>Leave a Reply</h2>
-          {comment && <p role="status">Local preview · {comment}</p>}
+          {comment && <p role="status">Your comment · {comment}</p>}
           <form
             className="form"
             onSubmit={(e) => {
@@ -455,15 +456,15 @@ export function Legal() {
     <section className="wrap space">
       <h1>Legal notices</h1>
       <p>
-        Medicashop is a portfolio demonstration based on the MoxCreative
-        template. Products, prices, personnel, testimonials, statistics, service
-        hours and policies are illustrative. No pharmacy services, medical
-        advice, sales, deliveries or payments are provided.
+        Medicashop uses the MoxCreative template. Staff profiles, reviews and
+        customer stories are fictional. Prices, statistics, hours and policies
+        are for illustration only. This site does not provide medical advice,
+        dispense medicines, accept payments or ship orders.
       </p>
       <p>
-        Cart and sample account data stay in your browser tab for this session.
-        Use fictional details only. Email links open your mail app. Messages are
-        sent only when you send the draft. The contact page embeds
+        Your cart, profile and order summaries stay in this browser tab. Keep
+        personal and payment details private. Email links open your mail app.
+        Messages are sent only when you send the draft. The contact page embeds
         OpenStreetMap.
       </p>
       <a className="btn" href={url("contact-us")}>

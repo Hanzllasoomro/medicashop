@@ -77,12 +77,12 @@ export function Why() {
           [
             Tags,
             "Extra Discount",
-            "Try WELCOME35 in your cart to explore a 35% discount on the sample range.",
+            "Enter WELCOME35 in your cart to save 35% on your first purchase.",
           ],
           [
             Headset,
             "24/7 Premium Support",
-            "Browse our help center at any time or leave a message for the project owner.",
+            "Visit the help center any time or send us a message if you need a hand.",
           ],
         ].map(([Icon, title, body]) => (
           <a
@@ -141,7 +141,10 @@ export function Testimonials() {
       <div className="wrap">
         <small>Testimonial</small>
         <h2>What they say about us</h2>
-        <p>Sample customer stories from the Medicashop demo.</p>
+        <p>
+          From comparing pack sizes to finding the right shampoo, the details
+          matter.
+        </p>
         <div className="trio">
           {quotes.map((_, i) => {
             const [name, file, quote] = quotes[(i + index) % 3];

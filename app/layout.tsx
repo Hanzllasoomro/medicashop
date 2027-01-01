@@ -10,7 +10,7 @@ import { Header, Footer } from "./shared";
 export const metadata: Metadata = {
   title: { default: "Medicashop", template: "%s | Medicashop" },
   description:
-    "Explore Medicashop, a pharmacy storefront design demo featuring personal care, everyday essentials and medical supplies.",
+    "Explore personal care products, everyday essentials and medical supplies at Medicashop. Compare prices, sizes and product details.",
   icons: { icon: img("icon.png") },
 };
 export default function Layout({ children }: { children: React.ReactNode }) {

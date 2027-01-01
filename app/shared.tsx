@@ -132,7 +132,8 @@ export function Header() {
       <div className="top">
         <div className="wrap row">
           <a href={url("shop")}>
-            <CircleAlert /> Discount up to 35% for first purchase only this month.
+            <CircleAlert /> Discount up to 35% for first purchase only this
+            month.
           </a>
           <a href={"mailto:" + email}>
             <Mail />
@@ -288,13 +289,13 @@ export function Footer({ buildYear }: { buildYear: number }) {
           <div>
             <Logo />
             <p>
-              Explore everyday essentials, personal care and pharmacy supplies
-              in this demo storefront.
+              Find everyday essentials, personal care products and pharmacy
+              supplies for your family.
             </p>
             <img
               width="270"
               src={img("Payment-Icon.png")}
-              alt="Sample payment options"
+              alt="Payment logos"
             />
           </div>
           <div>
@@ -327,7 +328,8 @@ export function Footer({ buildYear }: { buildYear: number }) {
         </div>
         <div className="row end">
           <span>
-            © {year} Medicashop · Design by <a href={instagram}>Hanzlla Soomro</a>
+            © {year} Medicashop · Design by{" "}
+            <a href={instagram}>Hanzlla Soomro</a>
           </span>
           <Social />
         </div>
@@ -369,13 +371,13 @@ export function Benefits() {
     <aside className="benefits panel center">
       <Truck />
       <h5>International Shipment</h5>
-      <p>Explore delivery options in our sample checkout.</p>
+      <p>Find answers to delivery questions in our FAQ.</p>
       <ShieldPlus />
       <h5>30 Days Warranty</h5>
-      <p>Preview our 30-day returns policy in the FAQ.</p>
+      <p>Check the FAQ for warranty and return details.</p>
       <CreditCard />
       <h5>Secure Payment</h5>
-      <p>No money changes hands in this demo.</p>
+      <p>Review your total without entering card details.</p>
     </aside>
   );
 }

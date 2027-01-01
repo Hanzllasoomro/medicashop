@@ -45,6 +45,24 @@ const errors = new Set();
 try {
   const page = await browser.newPage();
   page.setDefaultTimeout(6000);
+  const checkCopy = async () => {
+    const copy = await page.evaluate(() =>
+      [
+        document.title,
+        document.querySelector('meta[name="description"]')?.content,
+        document.body.innerText,
+        ...Array.from(document.images, (image) => image.alt),
+        ...Array.from(document.querySelectorAll("input, textarea"), (field) =>
+          [field.placeholder, field.value].join(" "),
+        ),
+      ].join("\n"),
+    );
+    assert.doesNotMatch(
+      copy,
+      /\b(?:demo|demonstration|sample)s?\b/i,
+      page.url(),
+    );
+  };
   page.on("pageerror", (e) => errors.add(page.url() + " " + e.message));
   page.on("response", (r) => {
     if (r.status() >= 400 && r.url().startsWith(root))
@@ -80,6 +98,7 @@ try {
         );
       });
       await page.waitForSelector("header[data-ready=true]");
+      await checkCopy();
       const issues = await page.evaluate(() => {
         const result = [...document.images]
           .filter((i) => !i.naturalWidth)
@@ -131,6 +150,8 @@ try {
   await page.locator(".item a").first().click();
   await ready();
   await page.getByLabel("View photo 2").click();
+  await click("Reviews (1)");
+  await checkCopy();
   await page.getByLabel("Quantity", { exact: true }).fill("2");
   await click("Add to cart");
   await page.getByLabel("View cart", { exact: true }).click();
@@ -141,10 +162,19 @@ try {
   await click("Apply coupon");
   await page.getByText("$21.45", { exact: true }).waitFor();
   await click("Proceed to Checkout");
-  await click("Place demo order");
-  await page.getByText("Thank you. Your demo order is complete.").waitFor();
+  await ready();
+  await checkCopy();
+  await click("Save order summary");
+  await page.getByText("Your order summary is ready.").waitFor();
+  await checkCopy();
   await go("login/");
-  await click("Log in to demo");
+  await click("Continue as guest");
+  await ready();
+  await checkCopy();
+  for (const section of ["Addresses", "Account Details", "Downloads"]) {
+    await click(section);
+    await checkCopy();
+  }
   await click("Orders");
   await page.getByText(/Order #/).waitFor();
   await go("faq/");

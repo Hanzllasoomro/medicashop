@@ -180,7 +180,11 @@ export function Detail({ p }: { p: Product }) {
           <ul>
             <li>{p.detail}</li>
             <li>{p.category}</li>
-            <li>Sample catalog item</li>
+            <li>
+              {p.original > p.price
+                ? `Save ${money(p.original - p.price)} per item`
+                : "Use WELCOME35 for 35% off your first purchase"}
+            </li>
           </ul>
           <form
             className="row"
@@ -202,11 +206,7 @@ export function Detail({ p }: { p: Product }) {
           </form>
           <hr />
           <Share compact />
-          <img
-            width="270"
-            src={img("Payment-Icon.png")}
-            alt="Sample payment methods"
-          />
+          <img width="270" src={img("Payment-Icon.png")} alt="Payment logos" />
         </div>
         <Benefits />
       </section>
@@ -252,10 +252,7 @@ export function Detail({ p }: { p: Product }) {
           <>
             <h4>Reviews</h4>
             {rated ? (
-              <p>
-                ★★★★★ · Sample review — “The wide lid makes the jar easy to
-                open.”
-              </p>
+              <p>★★★★★ · “The wide lid makes the jar easy to open.”</p>
             ) : (
               <p>There are no reviews yet.</p>
             )}

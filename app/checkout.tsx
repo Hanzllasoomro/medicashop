@@ -8,8 +8,8 @@ import { useStore, totals, lines, type Basket, type Order } from "./store";
 function Empty({ summary = false }: { summary?: boolean }) {
   return (
     <section className="wrap space center">
-      <h3>{summary ? "No demo orders yet" : "Your cart is empty"}</h3>
-      <p>Add a product to try the demo checkout.</p>
+      <h3>{summary ? "No saved orders yet" : "Your cart is empty"}</h3>
+      <p>Add a product to your cart to get started.</p>
       <a className="btn" href={url("shop")}>
         Browse shop
       </a>
@@ -180,31 +180,30 @@ export function Cart() {
     </>
   );
 }
-const sample: Record<string, string> = {
-  "First Name": "Alex",
-  "Last Name": "Sample",
-  "Company Name (optional)": "",
-  "Country / Region": "Pakistan",
-  "Street address": "12 Example Road",
-  "Apartment (optional)": "",
-  "Town / City": "Karachi",
-  Province: "Sindh",
-  "Postcode / ZIP": "74000",
-  Phone: "00000000000",
-  "Email Address": "alex@example.com",
-};
+const billingFields = [
+  "First Name",
+  "Last Name",
+  "Company Name (optional)",
+  "Country / Region",
+  "Street address",
+  "Apartment (optional)",
+  "Town / City",
+  "Province",
+  "Postcode / ZIP",
+  "Phone",
+  "Email Address",
+];
 function Billing() {
   return (
     <div className="form panel billing">
       <h5>Billing Details</h5>
-      <p>Demo only. Use fictional details.</p>
-      {Object.entries(sample).map(([label, value]) => (
+      <p>All fields are optional. Please leave personal details out.</p>
+      {billingFields.map((label) => (
         <label key={label}>
           {label}
           <input
             name={label}
-            required={!label.includes("optional")}
-            defaultValue={value}
+            placeholder={label.replace(" (optional)", "")}
             autoComplete="off"
             type={label === "Email Address" ? "email" : "text"}
           />
@@ -250,7 +249,7 @@ export function Checkout() {
               Order Notes (optional)
               <textarea
                 name="Order Notes"
-                placeholder="Notes about your demo order"
+                placeholder="Notes about your order"
               />
             </label>
           </div>
@@ -282,12 +281,10 @@ export function Checkout() {
               ))}
               <hr />
               <p>
-                {method === "Cash on delivery"
-                  ? "Pay with cash upon delivery."
-                  : "Pay by check on delivery."}{" "}
-                This demo won’t charge you or ship an order.
+                Your summary stays in this tab. No payment will be taken or
+                order shipped.
               </p>
-              <button className="btn wide">Place demo order</button>
+              <button className="btn wide">Save order summary</button>
             </div>
           </aside>
         </form>
@@ -306,12 +303,12 @@ function SummaryContent({ orders }: { orders: Order[] }) {
       : {};
   return (
     <section className="wrap summary panel">
-      <h4>Thank you. Your demo order is complete.</h4>
+      <h4>Your order summary is ready.</h4>
       <div className="facts">
         {Object.entries({
           "Order Number": order.id,
           "Order Date": order.date,
-          "Order Email": billing["Email Address"] || "Demo guest",
+          "Order Email": billing["Email Address"] || "Guest",
           "Order Total": money(totals(order).total),
           "Payment Method": order.method,
         }).map(([name, value]) => (
@@ -322,16 +319,19 @@ function SummaryContent({ orders }: { orders: Order[] }) {
           </div>
         ))}
       </div>
-      <p>This is a simulation. No order was sent or payment taken.</p>
+      <p>Saved in this tab. No order was sent or payment taken.</p>
       <h5>Order Details</h5>
       <Breakdown order={order} />
       <h5>Billing Details</h5>
       <p>
-        {Object.values(billing).filter(Boolean).join(" · ") ||
-          "Only the most recent sample billing details are retained."}
+        {billingFields
+          .map((label) => billing[label])
+          .filter(Boolean)
+          .join(" · ") || "No billing details saved."}
       </p>
+      {billing["Order Notes"] && <p>Order notes · {billing["Order Notes"]}</p>}
       <button className="btn" onClick={() => window.print()}>
-        Print receipt
+        Print summary
       </button>{" "}
       <a href={url("my-account")}>My Account</a>
     </section>
@@ -354,42 +354,42 @@ export function Login() {
         <div className="panel">
           <img src={img("Lauch.png")} alt="" />
           <p>
-            <ShoppingBag /> Checkout faster with sample addresses
+            <ShoppingBag /> Review your cart before checkout
           </p>
           <p>
-            <Barcode /> Track orders and view purchase history
+            <Barcode /> View your saved order summaries
           </p>
           <p>
-            <LockKeyhole /> Explore simulated payments
+            <LockKeyhole /> Keep your details in this tab
           </p>
           <p>
-            <Medal /> Try membership discounts
+            <Medal /> Apply a discount code
           </p>
         </div>
         <form
           className="panel form"
           onSubmit={(e) => {
             e.preventDefault();
-            update({ profile: "Alex Sample" });
+            update({ profile: "Guest" });
             location.href = url("my-account");
           }}
         >
           <h3>Welcome back</h3>
           <label>
-            Demo username
-            <input readOnly value="demo" />
+            Username
+            <input readOnly value="Guest" />
           </label>
           <label>
-            Sample password
-            <input readOnly value="••••••••" />
+            Password
+            <input readOnly value="Not required" />
           </label>
-          <span>Preview account · This tab only</span>
-          <button className="btn">Log in to demo</button>
+          <span>Guest access lasts until you close this tab.</span>
+          <button className="btn">Continue as guest</button>
           <button type="button" className="link" onClick={() => setHelp(!help)}>
-            Lost your password?
+            How does guest access work?
           </button>
           {help && (
-            <p>Use the prefilled demo account. No real password is needed.</p>
+            <p>You can view your cart and saved orders without a password.</p>
           )}
         </form>
       </div>
@@ -442,27 +442,26 @@ export function Account() {
             <>
               <h5>Hello {profile || "Guest"}</h5>
               <p>
-                From your account dashboard you can view recent demo orders,
-                check the sample address and edit your display name. This
-                preview lasts for the current tab.
+                View saved orders, print a summary or edit your display name.
+                Your information stays in this tab until you close it.
               </p>
               {!profile && (
                 <a className="btn" href={url("login")}>
-                  Log in to demo
+                  Continue as guest
                 </a>
               )}
             </>
           ) : tab === "Orders" || tab === "Downloads" ? (
             <>
               <h4>{tab}</h4>
-              {!orders.length && <p>No demo orders yet.</p>}
+              {!orders.length && <p>No saved orders yet.</p>}
               {orders.map((o) => (
                 <p key={o.id}>
                   <a
                     className="link"
                     href={url("purchase-summary") + "?order=" + o.id}
                   >
-                    {tab === "Downloads" ? "Printable receipt" : "Order"} #
+                    {tab === "Downloads" ? "Printable summary" : "Order"} #
                     {o.id} · {money(totals(o).total)}
                   </a>
                 </p>
@@ -475,9 +474,13 @@ export function Account() {
             </p>
           ) : tab === "Addresses" ? (
             <>
-              <h4>Sample billing address</h4>
-              <p>12 Example Road, Karachi, Sindh 74000, Pakistan</p>
-              <p>You can change the sample billing information at checkout.</p>
+              <h4>Billing address</h4>
+              <p>You can add billing details at checkout.</p>
+              {orders.length > 0 && (
+                <a className="link" href={url("purchase-summary")}>
+                  View latest billing details
+                </a>
+              )}
             </>
           ) : (
             <form
@@ -491,7 +494,7 @@ export function Account() {
               }}
             >
               <label>
-                Demo display name
+                Display name
                 <input required name="name" defaultValue={profile || "Guest"} />
               </label>
               <button className="btn">Save changes</button>
